@@ -1,12 +1,14 @@
 """Print one short excuse for missing a meeting."""
 
 
+EXCUSE = (
+    "Sorry, my calendar reminded me, I said thanks out loud, "
+    "and somehow counted that as attending."
+)
+
+
 def main() -> None:
-    excuse = (
-        "Sorry, my reminder popped up, I nodded at it like a colleague, "
-        "and we both moved on."
-    )
-    print(excuse)
+    print(EXCUSE)
 
 
 if __name__ == "__main__":
